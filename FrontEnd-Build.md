@@ -8,3 +8,5 @@ Para construir la carpeta para deployar en el servidor deben:
 3.  copiar la carpeta dentro de webapps de tomcat
 
 ### Nota: Si lo van a deployar en su tomcat local omitan el paso 1.
+***
+Para mas informacion sobre el build hacer click [Aqui](https://angular.io/guide/deployment)
