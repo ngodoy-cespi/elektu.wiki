@@ -2,6 +2,6 @@
 
 Lista de secciones.
   * Deploy
-      * [[FrontEnd deploy]]
-      * [[BackEnd deploy]]
+      * [[FrontEnd Build]]
+      * [[BackEnd Build]]
   * [[Migraciones]]
