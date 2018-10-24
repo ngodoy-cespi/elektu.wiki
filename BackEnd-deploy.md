@@ -1,6 +1,6 @@
 Cuando se construye el war se debe:
 1. Crear una nueva carpeta dentro de "src/main/resources/migration" con el nombre "migration-to-{{numero de version a la que se migra}}".
-2.  Crear dentro de la carpeta del paso 1 un archivo sql con el nombre "V{{año}}.{{mes}}.{{dia}}.{{hora}}.{{minutos}}__U_2.2_Version_Change.sql".
+2.  Crear dentro de la carpeta del paso 1 un archivo sql con el nombre "V{{año}}.{{mes}}.{{dia}}.{{hora}}.{{minutos}}__U_{{numero de version a la que se migra}}_Version_Change.sql".
 3. Dentro del archivo se redacta la consulta:
                                               ```
                                                  UPDATE parametroglobal
