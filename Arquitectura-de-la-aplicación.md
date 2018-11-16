@@ -1,1 +1,2 @@
-Escritos sobre la arquitectura de la aplicación...
+* Estructura de directorios
+* Elementos y navegación
