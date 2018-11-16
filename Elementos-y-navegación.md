@@ -38,4 +38,4 @@ this.elementoVotable = navParams.get('elementoVotable');`
 
 ### ¿Cómo puedo utilizar los tags de ionic desde una componente?
 
-Este es un claro ejemplo del uso del archivo componentsModule en modo "importación" en vez de "exportación", supongamos que tengo la componente que contiene un mapa AGM, y quiero que ese mapa tenga marcadores que muestren los cards de ionic, bueno lo que tengo que hacer es ir al components.module.ts y en la sección "imports" especificarle "IonicModule.forRoot(MiComponenteMapa)", de esa manera el componente va a conocer los tags como <ion-card>, etc.
+Este es un claro ejemplo del uso del archivo componentsModule en modo "importación" en vez de "exportación", supongamos que tengo la componente que contiene un mapa AGM, y quiero que ese mapa tenga marcadores que muestren los cards de ionic, bueno lo que tengo que hacer es ir al components.module.ts y en la sección "imports" especificarle "IonicModule.forRoot(MiComponenteMapa)", de esa manera el componente va a conocer los tags como `<ion-card>`, etc.
