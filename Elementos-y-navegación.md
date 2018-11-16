@@ -39,3 +39,9 @@ this.elementoVotable = navParams.get('elementoVotable');`
 ### ¿Cómo puedo utilizar los tags de ionic desde una componente?
 
 Este es un claro ejemplo del uso del archivo componentsModule en modo "importación" en vez de "exportación", supongamos que tengo la componente que contiene un mapa AGM, y quiero que ese mapa tenga marcadores que muestren los cards de ionic, bueno lo que tengo que hacer es ir al components.module.ts y en la sección "imports" especificarle "IonicModule.forRoot(MiComponenteMapa)", de esa manera el componente va a conocer los tags como `<ion-card>`, etc.
+
+### Utilización de firebase y login social
+
+En el caso de elektu PWA tuvimos que pensar en el login social nuevamente, pero ya que teníamos el enfoque de arrancar de cero con esta tecnología, se optó por experimentar servicios que provee la plataforma de desarrollo de google **Firebase**, los servicios utilizados no fueron todos sino algunos, mas específicamente: autenticación, hosting, funciones y messaging.
+
+A grandes rasgos, lo que hicimos fue configurar la autenticación de firebase, seguir los pasos para obtener credenciales con los proveedores de Google, Facebook y por email (aunque al final éste último no lo usamos), y una vez que obtenemos credenciales de un "usuario autenticado" por medio de estos proveedores, fusionamos la información en una clase que implementa el "user" de firebase y los atributos del usuario de nuestro modelo elektu, de este modo tenemos una especie de "usuario super poderoso" que concentra toda la información de credenciales provistas con firebase y la de nuestro backend.
