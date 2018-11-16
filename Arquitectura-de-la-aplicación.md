@@ -1,2 +1,2 @@
-* Estructura de directorios
-* Elementos y navegación
+* [[Estructura de directorios]]
+* [[Elementos y navegación]]
