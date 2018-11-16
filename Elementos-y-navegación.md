@@ -31,3 +31,5 @@ Y el receptor algo como:
 
 `constructor(public navCtrl: NavController, public navParams: NavParams) {
 this.elementoVotable = navParams.get('elementoVotable');`
+
+Algo a considerar es, **¿como se puede hacer para realizar la redirección cuando la acción la quiero tomar desde una componente en lugar de una página?** Bueno, en este caso es tan simple como importar e inyectar el NavController de 'ionic-angular' en el constructor de la componente y usarlo como cualquier página. 
