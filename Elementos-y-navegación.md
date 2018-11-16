@@ -1,0 +1,33 @@
+### Páginas
+
+Las aplicaciones en IONIC 3 están basadas en páginas (pages), éstas se crean con el comando "**ionic g page NombreDeLaPagina**" por el cuál se genera un conjunto de archivos relacionados los cuales tienen distintas tareas.
+
+* **NombreDeLaPagina.ts** --> Contiene el código de typescript para el comportamiento de la página.
+* **NombreDeLaPagina.sass** --> Contiene los estilos que se aplican localmente a esa página.
+* **NombreDeLaPagina.html** --> Contiene la estructura html de la página.
+* **NombreDeLaPagina.module.ts** --> Contiene las importaciones de clases y módulos que usará la página, por ejemplo a la hora de renderizar html. Si por ejemplo se quiere utilizar una componente desde una página, se debe importar la misma en éste archivo, por lo general los módulos de las páginas serán módulos hijos que luego debe importarse desde el módulo padre "app.module.ts".
+
+### Uso de componentes Angular en páginas ionic
+
+La aplicación IONIC básicamente se define en páginas, pero también se pueden definir componentes como en Angular, en este caso las mismas se crean con el comando "**ionic g component NombreDeLaComponente**". Cuando se realiza esto, se genera (además de los archivos html, sass y .ts) un archivo llamado "_components.module.ts_", en este módulo se pueden definir e importar todos los módulos que se van a usar desde las componentes y exportar todo eso como un paquete que "represente a las componentes" llamado ComponentsModule (Puede ser cualquier nombre, pero este es por defecto). Cuando se quiera utilizar cierta componente desde una página, para que la pueda reconocer hay que importar desde el módulo de esa página, el "ComponentsModule" y ponerlo en la sección de "imports".
+
+El flujo sería:
+1. Creo componentes.
+1. Las exporto por el ComponentsModule.
+1. Importo las componentes desde el page.module de las páginas que las quieran usar.
+1. Exporto los módulos de las páginas (por ejemplo con el nombre "MiPageModule").
+1. Importo los módulos de las páginas desde el módulo raíz "app.module.ts" en la sección de imports.
+
+### Navegación
+
+A diferencia de lo que usamos en Angular con un módulo de rooteo, la forma de navegación en IONIC (Hasta la versión 3, porque para ionic 4 se va a usar la misma idea que Angular) es a través de una “pila de navegación”. Cuando se crea una nueva página, en el archivo "miPagina.ts" tenemos que en el constructor se inyecta un NavController, éste es usado para navegar, por lo que si queremos ir desde una página a otra, hacemos algo como: “_this.navCtrl.push(otrapágina)_”. También se pueden agregar parámetros y desde la otra página recibirlos en el constructor.
+Para enviar parámetros es similar, el emisor tendría algo como:
+
+`this.navCtrl.push(ConcursanteDetallePage, { elementoVotable: elementoVotable }).catch((error: any) => {
+console.log('Didn't set nav root: ${error}');
+});`
+
+Y el receptor algo como:
+
+`constructor(public navCtrl: NavController, public navParams: NavParams) {
+this.elementoVotable = navParams.get('elementoVotable');`
