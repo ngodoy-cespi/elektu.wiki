@@ -18,6 +18,10 @@ El flujo sería:
 1. Exporto los módulos de las páginas (por ejemplo con el nombre "MiPageModule").
 1. Importo los módulos de las páginas desde el módulo raíz "app.module.ts" en la sección de imports.
 
+Cuando generamos una página, se genera su propio módulo, ese módulo es hijo del appmodule.
+Una cosa a considerar con esto es que si tenemos una declaración en el módulo principal de la página, no vamos a estar habilitados para acceder a una página de modo lazy loaded.
+
+
 ### Navegación
 
 A diferencia de lo que usamos en Angular con un módulo de rooteo, la forma de navegación en IONIC (Hasta la versión 3, porque para ionic 4 se va a usar la misma idea que Angular) es a través de una “pila de navegación”. Cuando se crea una nueva página, en el archivo "miPagina.ts" tenemos que en el constructor se inyecta un NavController, éste es usado para navegar, por lo que si queremos ir desde una página a otra, hacemos algo como: “_this.navCtrl.push(otrapágina)_”. También se pueden agregar parámetros y desde la otra página recibirlos en el constructor.
