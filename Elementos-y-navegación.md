@@ -32,10 +32,10 @@ Y el receptor algo como:
 `constructor(public navCtrl: NavController, public navParams: NavParams) {
 this.elementoVotable = navParams.get('elementoVotable');`
 
-### ¿como se puede hacer para realizar la redirección cuando la acción la quiero tomar desde una componente en lugar de una página?
+### ¿Cómo se puede hacer para realizar la redirección cuando la acción la quiero tomar desde una componente en lugar de una página?
 
  Bueno, en este caso es tan simple como importar e inyectar el NavController de 'ionic-angular' en el constructor de la componente y usarlo como cualquier página. 
 
-### ¿Como puedo utilizar los tags de ionic desde una componente?
+### ¿Cómo puedo utilizar los tags de ionic desde una componente?
 
 Este es un claro ejemplo del uso del archivo componentsModule en modo "importación" en vez de "exportación", supongamos que tengo la componente que contiene un mapa AGM, y quiero que ese mapa tenga marcadores que muestren los cards de ionic, bueno lo que tengo que hacer es ir al components.module.ts y en la sección "imports" especificarle "IonicModule.forRoot(MiComponenteMapa)", de esa manera el componente va a conocer los tags como <ion-card>, etc.
