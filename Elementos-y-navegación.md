@@ -45,7 +45,7 @@ Este es un claro ejemplo del uso del archivo componentsModule en modo "importaci
 
 ### ¿Cómo utilizar una página (page) de ionic dentro de otra página de ionic?
 
-Por ejemplo podemos considerar una página contenida y una página contenedora, la página contenedora va a tener el selector de la que quiere contener y la página que va a ser contenida debe exportar su selector desde su módulo en el arreglo de " exports:[] ".
+Por ejemplo podemos considerar una página contenida y una página contenedora, la página que va a ser contenida debe exportar su selector desde su módulo en el arreglo de " exports:[contenidaPage]", la página contenedora va a tener el selector de la que quiere contener y debe declarar en el arreglo "imports:[contenidaModule]" de su módulo el módulo correspondiente a la pagina que va a importar (contener).
 
 ### Utilización de firebase y login social
 
