@@ -39,9 +39,13 @@ this.elementoVotable = navParams.get('elementoVotable');`
 
  Bueno, en este caso es tan simple como importar e inyectar el NavController de 'ionic-angular' en el constructor de la componente y usarlo como cualquier página. 
 
-### ¿Cómo puedo utilizar los tags de ionic desde una componente?
+### ¿Cómo puedo utilizar los tags de ionic desde una componente angular?
 
 Este es un claro ejemplo del uso del archivo componentsModule en modo "importación" en vez de "exportación", supongamos que tengo la componente que contiene un mapa AGM, y quiero que ese mapa tenga marcadores que muestren los cards de ionic, bueno lo que tengo que hacer es ir al components.module.ts y en la sección "imports" especificarle "IonicModule.forRoot(MiComponenteMapa)", de esa manera el componente va a conocer los tags como `<ion-card>`, etc.
+
+### ¿Cómo utilizar una página (page) de ionic dentro de otra página de ionic?
+
+Por ejemplo podemos considerar una página contenida y una página contenedora, la página contenedora va a tener el selector de la que quiere contener y la página que va a ser contenida debe exportar su selector desde su módulo en el arreglo de " exports:[] ".
 
 ### Utilización de firebase y login social
 
